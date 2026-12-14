@@ -1,6 +1,6 @@
 <div align="center">
 
-# TAMPINGFORYOU
+# samuel
 
 `software development` · `systems programming`
 
