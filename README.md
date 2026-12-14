@@ -2,11 +2,24 @@
 
 # samuel
 
-`software development` · `systems programming`
+`reverse engineering` · `systems programming`
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1500&color=FF405B&center=true&vCenter=true&width=480&lines=reading+assembly.;building+tools.;one+more+commit." alt="reading assembly. building tools. one more commit." />
 
 </div>
+
+---
+
+## Engenharia reversa
+
+[**04 crackmes em C++**](https://github.com/tampingforyou/desafios-re) · [soluções em x64](https://github.com/tampingforyou/desafios-re/blob/main/PALAVRAS.md) · [leitor de seções PE](https://github.com/tampingforyou/mapa-de-secoes)
+
+### Forks com ferramentas próprias
+
+| formato | projeto original | o que adicionei |
+|:---|:---|:---|
+| PE | [erocarrera/pefile](https://github.com/erocarrera/pefile) | [comparação de seções por SHA-256](https://github.com/tampingforyou/pefile/blob/master/COMPARAR.md) |
+| ELF | [eliben/pyelftools](https://github.com/eliben/pyelftools) | [tamanho das seções em disco e memória](https://github.com/tampingforyou/pyelftools/blob/main/TAMANHOS.md) |
 
 ---
 
@@ -63,7 +76,7 @@ I like following a line of code all the way down to the instructions the CPU run
 | `04` | [filtro-de-logs](https://github.com/tampingforyou/filtro-de-logs) | Picos de mensagens repetidas em janelas de um segundo |
 | `05` | [tempo-por-quadro](https://github.com/tampingforyou/tempo-por-quadro) | Gráfico SVG de tempos de quadro, FPS e P99 |
 | `06` | [mapa-de-secoes](https://github.com/tampingforyou/mapa-de-secoes) | Leitura de seções PE32 e PE32+ sem executar o arquivo |
-| `07` | [desafios-re](https://github.com/tampingforyou/desafios-re) | Dois crackmes autorais com soluções em assembly x64 |
+| `07` | [desafios-re](https://github.com/tampingforyou/desafios-re) | Quatro crackmes autorais com soluções em assembly x64 |
 
 ---
 
