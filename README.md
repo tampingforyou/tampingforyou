@@ -46,23 +46,24 @@ I like following a line of code all the way down to the instructions the CPU run
 
 ## Roadmap
 
-- [ ] Trace a function from source to assembly
-- [ ] Build a small PE file viewer
+- [x] Trace a function from source to assembly
+- [x] Build a small PE file viewer
 - [ ] Visualize frame times in a debug overlay
 - [ ] Write up a debugging session
 
 ---
 
-## Projects
+## Projetos
 
-```text
-~/ideas
-├── pe-viewer       # map sections and imports
-├── frame-time      # plot slow frames
-└── debug-notes     # save the bugs worth remembering
-```
-
-[Browse my repositories](https://github.com/tampingforyou?tab=repositories)
+| etapa | projeto | o que eu explorei |
+|:---:|:---|:---|
+| `01` | [calculadora-js](https://github.com/tampingforyou/calculadora-js) | Calculadora no navegador com teclado e botões |
+| `02` | [calculadora-java](https://github.com/tampingforyou/calculadora-java) | Contas com BigDecimal e histórico da sessão |
+| `03` | [calculadora-cpp](https://github.com/tampingforyou/calculadora-cpp) | Expressões com parênteses e precedência em C++20 |
+| `04` | [filtro-de-logs](https://github.com/tampingforyou/filtro-de-logs) | Picos de mensagens repetidas em janelas de um segundo |
+| `05` | [tempo-por-quadro](https://github.com/tampingforyou/tempo-por-quadro) | Gráfico SVG de tempos de quadro, FPS e P99 |
+| `06` | [mapa-de-secoes](https://github.com/tampingforyou/mapa-de-secoes) | Leitura de seções PE32 e PE32+ sem executar o arquivo |
+| `07` | [desafios-re](https://github.com/tampingforyou/desafios-re) | Dois crackmes autorais com soluções em assembly x64 |
 
 ---
 
